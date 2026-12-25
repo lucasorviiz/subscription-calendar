@@ -28,3 +28,7 @@ The app is made to run as a Claude artifact and saves subscriptions in the artif
 Opened directly in a browser or hosted elsewhere, such as GitHub Pages, the calendar appears but **cannot load or save subscriptions**. That would need a different storage layer.
 
 No subscription data is stored in this repository.
+
+## License
+
+[MIT](LICENSE)
