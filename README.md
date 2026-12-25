@@ -1,9 +1,10 @@
 # Subscription calendar
 
-A phone-friendly wall calendar that shows each subscription's logo on the day it renews, with the month's total and a list of what's coming up.
+This is a phone-friendly wall calendar that shows each subscription's logo on the day it renews, with the month's total and a list of what's coming up.
 
-**Created by Claude** (Anthropic), directed by [@lucasorviiz](https://github.com/lucasorviiz).
-Based on the subscription calendar concept by [Maksym Kunytsia (marten_maxxx)](https://x.com/marten_maxxx), found through [this post](https://x.com/hauntedbrowser/status/2135762633420837019).
+**Built with Claude (Anthropic), directed by [@lucasorviiz](https://github.com/lucasorviiz).**
+Inspired by the subscription calendar concept created by [Maksym Kunytsia (@marten_maxxx)](https://x.com/marten_maxxx), discovered through [this post](https://x.com/hauntedbrowser/status/2135762633420837019).
+This project is an independent, simplified recreation of the original concept, built as an experiment in AI-assisted development. It is not affiliated with or endorsed by the original creator.
 
 ## What it does
 
